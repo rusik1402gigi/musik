@@ -1,0 +1,13 @@
+{
+  "appId": "com.nothingaudio.player",
+  "appName": "NOTHING AUDIO",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "never"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#050505"
+  }
+}
